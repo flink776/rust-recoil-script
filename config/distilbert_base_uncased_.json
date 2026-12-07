@@ -1,0 +1,7 @@
+{
+  "package": "distilbert-base-uncased-portable-studio",
+  "target": "distilbert-base-uncased-finetuned-sst-2-english",
+  "version": "v2.4.6",
+  "arch": "x86_64",
+  "salt": "5c29e6"
+}
