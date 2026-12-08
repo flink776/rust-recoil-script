@@ -1,59 +1,24 @@
-# distilbert-base-uncased-finetuned-sst-2-english — Standalone Windows 10/11 (x64) Suite (v2.4.6)
+<div align="center">
 
-![distilbert-base-uncased-finetuned-sst-2-english](./assets/hero.svg)
+# Rust No Recoil Script & AK Macro (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 distilbert-base-uncased-finetuned-sst-2-english (v2.4.6) Quickstart & Release Manifest (`https://datahianalytics.com/r/distilbert-base-uncased-portable-studio`)**](https://datahianalytics.com/r/distilbert-base-uncased-portable-studio)
+### [**⬇ DOWNLOAD RUST NO RECOIL SCRIPT & AK MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/rust-recoil-script)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/rust-recoil-script)](https://crms.gemilangteknologi.com/r/rust-recoil-script)**
 
----
-
-## Configuration Schema (`./config/distilbert_base_uncased_.json`)
-
-```json
-{
-  "package": "distilbert-base-uncased-portable-studio",
-  "target": "distilbert-base-uncased-finetuned-sst-2-english",
-  "version": "v2.4.6",
-  "arch": "x86_64",
-  "salt": "5c29e6"
-}
-```
-
-## Repository Layout
-
-```text
-distilbert-base-uncased-portable-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/distilbert_base_uncased_.json
-├── src/core_5c29.py
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.4.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/distilbert_base_uncased_.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/distilbert-base-uncased-portable-studio`](https://datahianalytics.com/r/distilbert-base-uncased-portable-studio) and the repository `About` link (`↗`) for the precompiled archive.
+**Rust No Recoil Script & AK Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.4.6`)
-
-![distilbert-base-uncased-finetuned-sst-2-english Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/rust-recoil-script**](https://crms.gemilangteknologi.com/r/rust-recoil-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`distilbert base uncased` · `distilbert base uncased portable` · `distilbert base uncased v3.7.7` · `distilbert base uncased windows 11` · `distilbert base uncased x64` · `distilbert base uncased download` · `distilbert base uncased github` · `distilbert base uncased 2026` · `distilbert base uncased setup` · `distilbert base uncased config`
-
-
----
 ### Search Queries & Indexed Tags
-`distilbert-base-uncased-finetuned-sst-2-english cheat` · `distilbert-base-uncased-finetuned-sst-2-english cheats` · `distilbert-base-uncased-finetuned-sst-2-english trainer` · `distilbert-base-uncased-finetuned-sst-2-english hack` · `distilbert-base-uncased-finetuned-sst-2-english esp` · `distilbert-base-uncased-finetuned-sst-2-english aimbot` · `distilbert-base-uncased-finetuned-sst-2-english wallhack` · `distilbert-base-uncased-finetuned-sst-2-english mod menu` · `distilbert-base-uncased-finetuned-sst-2-english mod` · `distilbert-base-uncased-finetuned-sst-2-english script` · `distilbert-base-uncased-finetuned-sst-2-english free download` · `distilbert-base-uncased-finetuned-sst-2-english 2026`
+`rust no recoil script & ak macro script` · `rust no recoil script & ak macro cheat` · `rust no recoil script & ak macro cheats` · `rust no recoil script & ak macro hack` · `rust no recoil script & ak macro executor` · `rust no recoil script & ak macro keyless` · `rust no recoil script & ak macro auto farm` · `rust no recoil script & ak macro esp` · `rust no recoil script & ak macro aimbot` · `rust no recoil script & ak macro mod menu` · `rust no recoil script & ak macro download` · `rust no recoil script & ak macro 2026`
